@@ -90,6 +90,12 @@
                         <img src="/images/social/behance.svg" alt="Behance" class="h-5 w-5">
                     </a>
                     {{ end }}
+                      {{ with .Site.Params.social.tiktok }}
+                    <a href="{{ . }}" class="text-gray-600 hover:text-gray-900" target="_blank" rel="noopener noreferrer">
+                        <span class="sr-only">TikTok</span>
+                        <img src="/images/social/tiktok.svg" alt="TikTok" class="h-5 w-5">
+                    </a>
+                    {{ end }}
                 </div>
             </div>
 
