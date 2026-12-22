@@ -113,8 +113,8 @@ other = "Popular"
 [mostPopular]
 other = "Most Popular"
 
-[perMonth]
-other = "/month"
+[perSession]
+other = "/sesi"
 
 # Documentation
 [documentation]

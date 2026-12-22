@@ -151,21 +151,25 @@ Customize your site's header, navigation, and menu appearance.
 ### Header Options
 
 **Background and Border**
+
 - `background`: Tailwind classes for header background
 - `border`: Tailwind classes for header border
 
 **Logo Settings**
+
 - `src`: Path to logo image file
 - `alt`: Alternative text for logo
 - `width`: Logo width (CSS value)
 - `height`: Logo height (CSS value)
 
 **Menu Styling**
+
 - `spacing`: Horizontal spacing between menu items
 - `font_size`: Text size for menu items
 - `font_weight`: Font weight for menu items
 
 **Dropdown Customization**
+
 - All properties accept Tailwind CSS classes
 - Customize width, padding, colors, shadows, etc.
 
@@ -303,12 +307,14 @@ Configure blog functionality and sidebar options.
 ### Blog Display Options
 
 **Post Metadata**
+
 - `show_reading_time`: Display estimated reading time
 - `show_author`: Show author name
 - `show_date`: Display publication date
 - `date_format`: Date format string (Go format)
 
 **Sidebar Widgets**
+
 - Each widget can be enabled/disabled individually
 - Customize titles and display counts
 - Tags can be displayed as cloud or list
@@ -349,6 +355,7 @@ Add only the social networks you want to display. Omit the others.
 The theme includes automatic GA4 integration. Simply add your measurement ID.
 
 **Features**:
+
 - Page view tracking
 - Event tracking
 - User engagement metrics
@@ -365,12 +372,14 @@ The theme includes automatic GA4 integration. Simply add your measurement ID.
 GTM provides more advanced tracking capabilities.
 
 **Features**:
+
 - Custom event tracking
 - Enhanced e-commerce
 - Multiple tag management
 - Advanced triggers and variables
 
 **Implementation**:
+
 - Head script automatically inserted
 - Body script (noscript) included
 - Compatible with GA4
@@ -429,6 +438,7 @@ For tracking scripts and tools not covered by Google Analytics or Google Tag Man
 ```
 
 **Use Cases**:
+
 - Third-party tracking scripts (Hotjar, Mixpanel, Heap, etc.)
 - Site verification meta tags
 - Custom fonts or stylesheets
@@ -514,11 +524,13 @@ Configure navigation menus for header and footer.
 ### Menu Parameters
 
 **Standard Parameters**
+
 - `name`: Display text
 - `url`: Link destination
 - `weight`: Sort order (lower = earlier)
 
 **Custom Parameters**
+
 - `has_submenu`: Enable dropdown menu
 - `submenu`: Array of submenu items
 - `external`: Mark as external link
@@ -584,6 +596,7 @@ Configure content rendering and syntax highlighting.
 ### Syntax Highlighting
 
 **Available Styles**:
+
 - `monokai` (default, dark theme)
 - `github`
 - `dracula`
@@ -592,6 +605,7 @@ Configure content rendering and syntax highlighting.
 - And many more from [Chroma Gallery](https://xyproto.github.io/splash/docs/)
 
 **Line Numbers**:
+
 - `lineNos`: Enable/disable line numbers
 - `lineNumbersInTable`: Use table format for better copy/paste
 
@@ -616,6 +630,7 @@ Configure categories, tags, and other taxonomies.
 ### Default Taxonomies
 
 The theme supports standard taxonomies:
+
 - **Categories**: Broad content groupings
 - **Tags**: Specific keywords and topics
 
@@ -813,6 +828,7 @@ Each language needs its own menu configuration:
 Create translation files for UI strings in your site's `i18n/` directory:
 
 **i18n/en.toml**
+
 ```toml
 [readMore]
 other = "Read More"
@@ -830,6 +846,7 @@ other = "Next"
 ```
 
 **i18n/zh-cn.toml**
+
 ```toml
 [readMore]
 other = "阅读更多"
@@ -872,6 +889,7 @@ content/
 Create translated versions by duplicating content and translating:
 
 **content/blog/my-post.md** (English)
+
 ```yaml
 ---
 title: "Getting Started with Hugo"
@@ -883,6 +901,7 @@ Content in English...
 ```
 
 **content/zh-cn/blog/my-post.md** (Chinese)
+
 ```yaml
 ---
 title: "Hugo入门指南"
@@ -896,6 +915,7 @@ tags: ["hugo", "网站开发"]
 #### Language Switcher
 
 The theme automatically includes a language switcher in the header when multiple languages are configured. It:
+
 - Shows the current language name
 - Displays a dropdown with available languages
 - Maintains the same page across languages when available
@@ -904,15 +924,18 @@ The theme automatically includes a language switcher in the header when multiple
 #### URL Structure
 
 By default:
+
 - Default language: `example.com/page/`
 - Other languages: `example.com/zh-cn/page/`
 
 To put all languages in subdirectories:
+
 ```toml
 defaultContentLanguageInSubdir = true
 ```
 
 Then:
+
 - Default language: `example.com/en/page/`
 - Other languages: `example.com/zh-cn/page/`
 
@@ -929,6 +952,7 @@ Then:
 #### Supported Languages
 
 The theme can support any language. Common language codes:
+
 - `en` - English
 - `es` - Spanish
 - `fr` - French
@@ -947,6 +971,7 @@ The theme can support any language. Common language codes:
 The theme includes comprehensive i18n support with the following translation keys:
 
 **Blog & Content:**
+
 - `readMore` - "Read More" link text
 - `readTime` - Reading time suffix (e.g., "min read")
 - `published` - "Published" label
@@ -957,6 +982,7 @@ The theme includes comprehensive i18n support with the following translation key
 - `allPosts` - "All Posts" link
 
 **Blog Post:**
+
 - `tableOfContents` - "Table of Contents" heading
 - `minRead` - Reading time text (e.g., "min read")
 - `previousPost` - "Previous Post" navigation
@@ -964,6 +990,7 @@ The theme includes comprehensive i18n support with the following translation key
 - `dateFormat` - Date format string (e.g., "January 2, 2006" or "2006年1月2日")
 
 **Blog Sidebar:**
+
 - `recentArticles` - "Recent Articles" heading
 - `popularTags` - "Popular Tags" heading
 - `subscribeNewsletter` - Newsletter subscription heading
@@ -973,6 +1000,7 @@ The theme includes comprehensive i18n support with the following translation key
 - `subscribeDisclaimer` - Privacy disclaimer text
 
 **Navigation & Pages:**
+
 - `home` - "Home" link
 - `about` - "About" link
 - `contact` - "Contact" link
@@ -981,21 +1009,25 @@ The theme includes comprehensive i18n support with the following translation key
 - `switchLanguage` - "Switch Language" label
 
 **Pagination:**
+
 - `previous` - "Previous" page link
 - `next` - "Next" page link
 
 **Features & Pricing:**
+
 - `seeItInAction` - "See it in action" heading
 - `popular` - "Popular" badge
 - `mostPopular` - "Most Popular" badge
-- `perMonth` - "/month" pricing suffix
+- `perSession` - "/sesi" pricing suffix
 
 **Homepage:**
+
 - `trustedByCompanies` - Company logos section heading
 - `lovedByTeams` - Testimonials section heading
 - `testimonialsDescription` - Testimonials section description
 
 **404 & Search:**
+
 - `noResults` - "No results found" message
 - `backToHome` - "Back to Home" link
 - `404Title` - "Page Not Found" heading
@@ -1004,6 +1036,7 @@ The theme includes comprehensive i18n support with the following translation key
 - `searchPlaceholder` - Search input placeholder
 
 **Footer:**
+
 - `copyright` - Copyright text (supports variables: `{{ .Year }}` and `{{ .SiteName }}`)
 - `builtWith` - "Built with" text
 - `and` - Conjunction "and"
@@ -1039,6 +1072,7 @@ If you need language-specific customization, set them in language parameters:
 See the demo site's `hugo.toml` for a complete working example with English and Simplified Chinese.
 
 For the complete list of translation keys with default values, see:
+
 ```bash
 cat themes/hugo-saasify-theme/i18n/en.toml
 ```
